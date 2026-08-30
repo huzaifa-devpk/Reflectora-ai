@@ -1,10 +1,10 @@
-# Personal Gemini Journal 📓✨
+# Personal Gemini Journal 
 
 A secure, private, AI-powered reflective journal that combines **Google Authentication**, **Firestore User Data Isolation**, **Server-Side Gemini AI integration**, and **Multi-Mode Reflection Tools**.
 
 ---
 
-## 🌟 Application Features
+##  Application Features
 
 1. **Strict User Data Isolation**:
    - Every journal session, message, and AI summary is stored strictly under `users/{uid}/sessions/{sessionId}`.
@@ -17,12 +17,12 @@ A secure, private, AI-powered reflective journal that combines **Google Authenti
    - Every server-side request verifies the client's Firebase JWT ID Token using the Firebase Admin SDK to derive the caller's true UID.
 
 3. **5 Specialized AI Reflection Modes**:
-   - 🧠 **Reflect**: Deep, exploratory psychological questioning to uncover root causes and emotions.
-   - 📄 **Summarize**: Synthesizes session topics, key themes, decisions, and next steps into structured JSON.
-   - 💡 **Brainstorm**: Explores creative angles, alternatives, and distinct perspectives.
-   - 🎯 **Action Plan**: Translates scattered thoughts into prioritized, phased (immediate/short/long-term) execution roadmaps.
-   - 💬 **Ask Gemini**: Empathetic, open-ended dialogue and journaling companion.
-   - 📜 **Controlled Personal Memory**: Securely cross-references summaries from the user's *own* past reflections when explicitly enabled (never cross-contaminates with other users).
+   -  **Reflect**: Deep, exploratory psychological questioning to uncover root causes and emotions.
+   -  **Summarize**: Synthesizes session topics, key themes, decisions, and next steps into structured JSON.
+   -  **Brainstorm**: Explores creative angles, alternatives, and distinct perspectives.
+   -  **Action Plan**: Translates scattered thoughts into prioritized, phased (immediate/short/long-term) execution roadmaps.
+   -  **Ask Gemini**: Empathetic, open-ended dialogue and journaling companion.
+   -  **Controlled Personal Memory**: Securely cross-references summaries from the user's *own* past reflections when explicitly enabled (never cross-contaminates with other users).
 
 4. **Search, Tags & Favorites**:
    - Instant search across session titles, tags, and AI summary themes.
@@ -38,7 +38,7 @@ A secure, private, AI-powered reflective journal that combines **Google Authenti
 
 ---
 
-## 🛡️ Agentic Threat Modeling & Countermeasures
+##  Agentic Threat Modeling & Countermeasures
 
 | Threat Zone | Identified Attack Vector / Scenario | Countermeasure & Implementation |
 | :--- | :--- | :--- |
@@ -50,7 +50,7 @@ A secure, private, AI-powered reflective journal that combines **Google Authenti
 
 ---
 
-## 🏗️ Architecture Diagram
+##  Architecture Diagram
 
 ```text
                      Client Browser
@@ -85,7 +85,7 @@ A secure, private, AI-powered reflective journal that combines **Google Authenti
 
 ---
 
-## 🔒 Firestore Security Rules
+##  Firestore Security Rules
 
 Deployed to protect all user documents:
 
@@ -119,7 +119,7 @@ service cloud.firestore {
 
 ---
 
-## 🔑 Environment Variables & Secret Configuration
+##  Environment Variables & Secret Configuration
 
 Copy `.env.example` to your operational environment:
 
@@ -152,7 +152,7 @@ gcloud secrets add-iam-policy-binding GEMINI_API_KEY \
 
 ---
 
-## 🚀 Local Development
+##  Local Development
 
 1. **Install Dependencies**:
    ```bash
@@ -177,7 +177,7 @@ gcloud secrets add-iam-policy-binding GEMINI_API_KEY \
 
 ---
 
-## ☁️ Google Cloud Run Deployment
+##  Google Cloud Run Deployment
 
 Deploy with automatic container build and verification labels:
 
@@ -197,7 +197,7 @@ gcloud run services update personal-gemini-journal \
 
 ---
 
-## 🧪 Security & Verification Walkthrough
+##  Security & Verification Walkthrough
 
 Execute the following test cases in the app's built-in **"Security Audit & Test"** modal:
 
